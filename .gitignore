@@ -1,0 +1,19 @@
+# Ignore API keys and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+logs/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env/
